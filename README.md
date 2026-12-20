@@ -50,7 +50,7 @@ This lab was engineered to build practical, entry-level SOC Analyst and Network 
 #### SOC Baseline Verification
 Before generating any test traffic, the **Alerts** dashboard was reviewed to establish a clean baseline (`0` alerts over the last 24 hours). In a real SOC, establishing a baseline allows analysts to distinguish normal environment conditions from newly triggered detections.
 
-![Security Onion 3.3.0 Alerts Dashboard Baseline](images/01-security-onion-baseline.png)
+![Security Onion 3.3.0 Alerts Dashboard Baseline](images/images01-security-onion-baseline.png)
 
 ---
 
@@ -63,11 +63,11 @@ Before generating any test traffic, the **Alerts** dashboard was reviewed to est
    * **Subnet Mask:** `255.255.255.0`
    * **Default Gateway:** *Blank*
 
-![Windows 11 Ethernet Settings with Static IP 10.10.10.20](images/02-windows11-network-settings.png)
+![Windows 11 Ethernet Settings with Static IP 10.10.10.20](images/images02-windows11-network-settings.png)
 
 5. Verified the network configuration and local TCP/IP stack in PowerShell using `ipconfig` and `ping 10.10.10.20`.
 
-![Windows PowerShell ipconfig and ping verification](images/03-windows11-ipconfig-ping.png)
+![Windows PowerShell ipconfig and ping verification](images/images03-windows11-ipconfig-ping.png)
 
 6. Enabled ICMP/File and Printer Sharing rules from an Administrator Command Prompt so the endpoint would respond to connectivity checks from Kali:
    ```cmd
